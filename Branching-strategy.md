@@ -15,3 +15,5 @@ If you make changes to a release branch in preparation for a new release merge t
 Feature branches are our most unstable branches. These are the branches where most of our commits are made -- they're basically the wild west.
 Try to merge feature branches -- whenever in a presentable state -- into master often.
 They should be named in the form of `feat/issue#-description`
+
+![A diagram of our branching strategy](https://github.com/MeasureOneCodeTwice/COMP-4350-PROJECT_NAME/blob/main/wiki-resources/branching-strategy/Branching%20strategy.svg)
