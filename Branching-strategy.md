@@ -2,8 +2,8 @@ The branching strategy this project uses is simple.
 We use three types of branches feature branches, release branches and the master branch.
 
 #### Main
-While it does trigger testing on pull requests our master branch is not meant to be completely stable.
-We try to merge often to the master branch in order to avoid merge conflicts.
+While pull requests to main do trigger our CI pipeline the branch is not meant to be completely stable.
+Try to merge often to the master branch in order to avoid merge conflicts and to keep master from falling too far behind.
 
 #### Release branches
 Release branches should have completely stable, ready for release code.
